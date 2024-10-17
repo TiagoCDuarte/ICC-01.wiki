@@ -1,4 +1,4 @@
-# Tiago cybersecurity wiki
+# Tiago Cybersecurity Wiki
    
 ## Modules:<br>
 #### [Module 0: Foundations](Module-0-Foundations)
