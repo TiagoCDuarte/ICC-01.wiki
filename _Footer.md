@@ -1,0 +1,1 @@
+My personal notes for each class goes here.
